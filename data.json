@@ -1,0 +1,126 @@
+{
+  "asOf": "Tuesday, 01 December 2026 (updated 17:32 IST)",
+  "nifty": {
+    "p": 25893.25,
+    "c": -257.3,
+    "pc": -0.98
+  },
+  "brief": [
+    "The Nifty 50 fell 0.98% to 25,893.25, and the Sensex fell 0.63% to 84,483.08.",
+    "Of the 33 large-cap stocks tracked, 9 rose and 24 fell. Bharat Electronics led the gainers (+2.17%) and Bajaj Auto was the weakest (-3.00%)."
+  ],
+  "idx": [
+    [
+      "NIFTY 50",
+      25893.25,
+      -257.3,
+      -0.98
+    ],
+    [
+      "SENSEX",
+      84483.08,
+      -537.95,
+      -0.63
+    ],
+    [
+      "BANK NIFTY",
+      64168.05,
+      -619.1,
+      -0.96
+    ]
+  ],
+  "stk": [
+    [
+      "TCS",
+      "NSE: TCS",
+      2625.1,
+      0.96
+    ],
+    [
+      "Infosys",
+      "NSE: INFY",
+      1176.7,
+      -0.65
+    ],
+    [
+      "HCL Technologies",
+      "NSE: HCLTECH",
+      1433.6,
+      -0.08
+    ],
+    [
+      "HDFC Bank",
+      "NSE: HDFCBANK",
+      868.05,
+      -0.71
+    ],
+    [
+      "Reliance Industries",
+      "NSE: RELIANCE",
+      1369.1,
+      -1.03
+    ],
+    [
+      "Hindalco",
+      "NSE: HINDALCO",
+      910.3,
+      -1.83
+    ]
+  ],
+  "com": [
+    [
+      "USD / INR",
+      "92.51",
+      "&#9650; rupee stronger by 48 paise"
+    ],
+    [
+      "Brent crude",
+      "about $90 / barrel",
+      "&#9660; 6.3% lower on the day"
+    ]
+  ],
+  "gain": [
+    [
+      "Bharat Electronics",
+      2.17
+    ],
+    [
+      "Kotak Mahindra Bank",
+      1.59
+    ],
+    [
+      "Asian Paints",
+      1.58
+    ],
+    [
+      "Axis Bank",
+      1.39
+    ],
+    [
+      "Hindustan Unilever",
+      1.36
+    ]
+  ],
+  "lose": [
+    [
+      "Bajaj Auto",
+      -3.0
+    ],
+    [
+      "Power Grid",
+      -2.93
+    ],
+    [
+      "Sun Pharma",
+      -2.87
+    ],
+    [
+      "Tech Mahindra",
+      -2.74
+    ],
+    [
+      "State Bank of India",
+      -2.47
+    ]
+  ]
+}
