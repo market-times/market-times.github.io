@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Market Times</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:#000;font:16px/1.55 Georgia,"Times New Roman",Times,serif}
+.paper{max-width:960px;margin:0 auto;padding:18px 16px 40px}
+h1{font:900 clamp(38px,9vw,78px)/1 Georgia,"Times New Roman",serif;text-align:center;margin:6px 0 8px}
+.rule{border:0;border-top:4px double #000;margin:0}
+.dateline{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:6px;border-bottom:1px solid #000;padding:6px 0;font-size:13px;font-style:italic}
+button{font:700 13px Georgia,serif;background:#fff;color:#000;border:2px solid #000;padding:6px 12px;cursor:pointer}
+button:hover,button:focus-visible{background:#000;color:#fff;outline:none}
+.icon{width:38px;height:36px;padding:0;display:inline-flex;align-items:center;justify-content:center}
+.icon svg{width:20px;height:20px}
+.mini{font-size:12px;padding:3px 8px;border-width:1px;white-space:nowrap}
+.lead{display:grid;grid-template-columns:1fr 1fr;border-bottom:1px solid #000}
+.lead>div{padding:16px 14px}
+.lead>div:first-child{border-right:1px solid #000}
+@media(max-width:640px){.lead{grid-template-columns:1fr}.lead>div:first-child{border-right:0;border-bottom:1px solid #000}}
+.kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;margin:0 0 4px}
+.big{font:900 clamp(44px,10vw,72px)/1 Georgia,serif;margin:2px 0;font-variant-numeric:tabular-nums}
+.chg{font-size:20px;font-weight:700}
+.up{color:#0a7d3c}.down{color:#c62828}
+h2{font:700 13px Georgia,serif;letter-spacing:.14em;text-transform:uppercase;border-top:3px solid #000;border-bottom:1px solid #000;padding:4px 0;margin:20px 0 6px}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+th{font-size:12px;letter-spacing:.1em;text-transform:uppercase;text-align:right;border-bottom:2px solid #000;padding:4px 6px}
+th:first-child,td:first-child{text-align:left}
+td{padding:6px;border-bottom:1px dotted #000;text-align:right}
+td:first-child{font-weight:700}
+td small{display:block;font-weight:400;font-size:12px;font-style:italic}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+@media(max-width:640px){.two{grid-template-columns:1fr}}
+.brief p{margin:0 0 10px}
+.ctl{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:8px 0;font-size:14px}
+select{font:inherit;border:2px solid #000;background:#fff;color:#000;padding:3px 6px}
+.alerts{border:2px solid #000;padding:8px 12px;margin:10px 0;font-size:14px}
+.alerts b{text-transform:uppercase;letter-spacing:.1em;font-size:12px}
+.alerts div{padding:2px 0}
+.hint{font-size:13px;font-style:italic;margin:4px 0}
+footer{border-top:4px double #000;margin-top:24px;padding-top:8px;font-size:12px;font-style:italic}
+@media print{button{display:none}}
+</style>
+</head>
+<body>
+<div class="paper">
+  <h1>The Market Times</h1>
+  <hr class="rule">
+  <div class="dateline">
+    <span>Closing report: <b id="asof"></b></span>
+    <span id="checked"></span>
+    <button id="refresh" class="icon" type="button" aria-label="Refresh" title="Refresh">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><path d="M21 3v6h-6"/></svg>
+    </button>
+  </div>
+
+  <div class="lead">
+    <div>
+      <p class="kicker">Headline index</p>
+      <div style="font-weight:700;font-size:20px">NIFTY 50</div>
+      <div class="big" id="nPrice"></div>
+      <div class="chg" id="nChg"></div>
+    </div>
+    <div class="brief">
+      <p class="kicker">Market in brief</p>
+      <div id="brief"></div>
+    </div>
+  </div>
+
+  <h2>Indices</h2>
+  <table><thead><tr><th>Index</th><th>Close</th><th>Change</th><th>%</th></tr></thead><tbody id="tIdx"></tbody></table>
+
+  <h2>Key stocks</h2>
+  <table><thead><tr><th>Company</th><th>Price (&#8377;)</th><th>%</th><th>Follow</th></tr></thead><tbody id="tStk"></tbody></table>
+
+  <h2>Follow stocks</h2>
+  <div class="ctl">
+    <label for="thr">Alert me when a followed stock moves by</label>
+    <select id="thr"><option value="1">1%</option><option value="2">2%</option><option value="3">3%</option><option value="5">5%</option></select>
+    <span>or more in a day</span>
+    <button id="notifyBtn" type="button">Turn on notifications</button>
+  </div>
+  <div class="hint" id="notifyStatus"></div>
+  <div id="alerts"></div>
+  <table><thead><tr><th>Followed stock</th><th>Price (&#8377;)</th><th>%</th><th></th></tr></thead><tbody id="tFollow"></tbody></table>
+
+  <div class="two">
+    <div><h2>Currency &amp; crude</h2>
+      <table><tbody id="tCom"></tbody></table></div>
+    <div><h2>Nifty movers</h2>
+      <table><tbody id="movers"></tbody></table></div>
+  </div>
+
+  <footer>Informational only, not investment advice. &#9650; up, &#9660; down.</footer>
+</div>
+
+<script>
+const SNAP={
+ asOf:'Friday, 27 November 2026 (NSE/BSE close)',
+ nifty:{p:25607.20,c:-277.30,pc:-1.07},
+ brief:[
+  'Indian equities closed lower on Friday as crude oil climbed on West Asia tensions and the rupee weakened. The Nifty 50 ended at 25,607.20 and the Sensex at 83,339.26, ending a four-week run of weekly gains for the Nifty.',
+  'IT, auto, realty and private bank stocks led the fall, while metal and chemical stocks rose. Markets reopen on Monday.'
+ ],
+ idx:[['NIFTY 50',25607.20,-277.30,-1.07],['SENSEX',83339.26,-989.33,-1.17],['BANK NIFTY',63040.90,-494.40,-0.78]],
+ stk:[['TCS','NSE: TCS',2572.50,-2.57],['Infosys','NSE: INFY',1151.30,-2.68],['HCL Technologies','NSE: HCLTECH',1424.10,-3.03],['HDFC Bank','NSE: HDFCBANK',857.25,-0.55],['Reliance Industries','NSE: RELIANCE',1382.60,-0.97],['Hindalco','NSE: HINDALCO',923.00,0.82]],
+ com:[['USD / INR','92.98','&#9660; rupee weaker by 60 paise'],['Brent crude','about $97 / barrel','&#9650; about 5% higher on the week']],
+ gain:[['Bharat Electronics',1.72],['JSW Steel',1.40],['Titan',0.95],['Hindalco',0.82],['SBI Life',0.74]],
+ lose:[['Shriram Finance',-3.99],['Bajaj Auto',-3.36],['HCL Technologies',-3.03],['Infosys',-2.68],['TCS',-2.57]]
+};
+const store={
+ get(k,f){try{const v=localStorage.getItem(k);return v===null?f:JSON.parse(v)}catch(e){return f}},
+ set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
+};
+let DATA=SNAP;
+let follows=store.get('mt_follow',[]);
+let thr=store.get('mt_thr',2);
+let seen=store.get('mt_seen',[]);
+let notifyOn=store.get('mt_notify',false);
+
+const n2=v=>v.toLocaleString('en-IN',{minimumFractionDigits:2,maximumFractionDigits:2});
+const ar=v=>v>=0?'\u25B2':'\u25BC';
+const sg=v=>(v>=0?'+':'\u2212')+Math.abs(v).toFixed(2)+'%';
+const cl=v=>v>0?'up':v<0?'down':'';
+const $=id=>document.getElementById(id);
+
+function render(d){
+  DATA=d;
+  $('asof').textContent=d.asOf;
+  $('nPrice').textContent=n2(d.nifty.p);
+  $('nPrice').className='big '+cl(d.nifty.c);
+  $('nChg').className='chg '+cl(d.nifty.c);
+  $('nChg').textContent=`${ar(d.nifty.c)} ${n2(Math.abs(d.nifty.c))}  (${sg(d.nifty.pc)})`;
+  $('brief').innerHTML=d.brief.map(t=>`<p>${t}</p>`).join('');
+  $('tIdx').innerHTML=d.idx.map(r=>{const c=cl(r[2]);return `<tr><td>${r[0]}</td><td class="${c}">${n2(r[1])}</td><td class="${c}">${ar(r[2])} ${n2(Math.abs(r[2]))}</td><td class="${c}">${sg(r[3])}</td></tr>`}).join('');
+  $('tStk').innerHTML=d.stk.map(r=>{
+    const c=cl(r[3]),on=follows.includes(r[0]);
+    return `<tr><td>${r[0]}<small>${r[1]}</small></td><td class="${c}">${n2(r[2])}</td><td class="${c}">${ar(r[3])} ${sg(r[3])}</td><td><button class="mini" data-f="${r[0]}">${on?'&#9733; Following':'&#9734; Follow'}</button></td></tr>`}).join('');
+  $('tCom').innerHTML=d.com.map(r=>`<tr><td>${r[0]}</td><td>${r[1]}</td><td style="font-weight:400">${r[2]}</td></tr>`).join('');
+  const m=(l,a)=>a.map((r,i)=>`<tr><td>${i?'':l}</td><td style="text-align:left;font-weight:400">${r[0]}</td><td class="${cl(r[1])}">${sg(r[1])}</td></tr>`).join('');
+  $('movers').innerHTML=m('Gainers',d.gain)+m('Losers',d.lose);
+  renderFollow(d);
+}
+function renderFollow(d){
+  const list=d.stk.filter(r=>follows.includes(r[0]));
+  $('tFollow').innerHTML=list.length?list.map(r=>{const c=cl(r[3]);
+    return `<tr><td>${r[0]}</td><td class="${c}">${n2(r[2])}</td><td class="${c}">${ar(r[3])} ${sg(r[3])}</td><td><button class="mini" data-f="${r[0]}">Unfollow</button></td></tr>`}).join('')
+   :`<tr><td colspan="4" style="text-align:left;font-weight:400;font-style:italic">No stocks followed yet. Tap Follow next to a stock in Key stocks.</td></tr>`;
+  const hits=list.filter(r=>Math.abs(r[3])>=thr);
+  $('alerts').innerHTML=hits.length?`<div class="alerts"><b>Alerts</b>`+hits.map(r=>`<div class="${cl(r[3])}">${r[0]} is ${r[3]>=0?'up':'down'} ${Math.abs(r[3]).toFixed(2)}% at &#8377;${n2(r[2])}</div>`).join('')+`</div>`:'';
+}
+function notifyNew(d){
+  if(!notifyOn||!('Notification' in window)||Notification.permission!=='granted')return;
+  d.stk.filter(r=>follows.includes(r[0])&&Math.abs(r[3])>=thr).forEach(r=>{
+    const key=r[0]+'|'+d.asOf+'|'+r[2];
+    if(seen.includes(key))return;
+    seen.push(key);seen=seen.slice(-200);store.set('mt_seen',seen);
+    try{new Notification('The Market Times',{body:`${r[0]} is ${r[3]>=0?'up':'down'} ${Math.abs(r[3]).toFixed(2)}% at \u20B9${n2(r[2])}`})}catch(e){}
+  });
+}
+function updNotifyUI(){
+  const b=$('notifyBtn'),s=$('notifyStatus');
+  if(!('Notification' in window)){b.disabled=true;b.textContent='Notifications not supported';s.textContent='Alerts will still show on this page.';return}
+  if(Notification.permission==='denied'){b.disabled=true;b.textContent='Notifications blocked';s.textContent='Allow notifications for this page in your browser settings. Alerts still show on this page.';return}
+  const on=notifyOn&&Notification.permission==='granted';
+  b.textContent=on?'Notifications on (tap to turn off)':'Turn on notifications';
+  s.textContent='Pop-up alerts work while this page is open in your browser and refreshes.';
+}
+async function load(){
+  let d=SNAP;
+  try{const r=await fetch('data.json?'+Date.now(),{cache:'no-store'});if(r.ok)d=await r.json()}catch(e){}
+  render(d);notifyNew(d);
+  $('checked').textContent='Checked '+new Date().toLocaleTimeString();
+}
+document.addEventListener('click',e=>{
+  const f=e.target.closest('[data-f]');
+  if(f){const n=f.dataset.f;follows=follows.includes(n)?follows.filter(x=>x!==n):[...follows,n];store.set('mt_follow',follows);render(DATA);}
+});
+$('thr').value=String(thr);
+$('thr').onchange=e=>{thr=+e.target.value;store.set('mt_thr',thr);renderFollow(DATA);notifyNew(DATA)};
+$('notifyBtn').onclick=async()=>{
+  if(notifyOn){notifyOn=false;store.set('mt_notify',false);updNotifyUI();return}
+  const p=await Notification.requestPermission();
+  if(p==='granted'){notifyOn=true;store.set('mt_notify',true);notifyNew(DATA)}
+  updNotifyUI();
+};
+$('refresh').onclick=load;
+updNotifyUI();load();
+setInterval(load,300000);
+</script>
+</body>
+</html>
