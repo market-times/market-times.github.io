@@ -1,126 +1,126 @@
 {
-  "asOf": "Wednesday, 02 December 2026 (updated 15:17 IST)",
+  "asOf": "Wednesday, 02 December 2026 (updated 18:25 IST)",
   "nifty": {
-    "p": 25597.85,
-    "c": -295.4,
-    "pc": -1.14
+    "p": 25670.0,
+    "c": -223.25,
+    "pc": -0.86
   },
   "brief": [
-    "The Nifty 50 fell 1.14% to 25,597.85, and the Sensex fell 1.20% to 83,472.28.",
-    "Of the 33 large-cap stocks tracked, 1 rose and 32 fell. Hindalco led the gainers (+0.85%) and TCS was the weakest (-3.87%)."
+    "The Nifty 50 fell 0.86% to 25,670.00, and the Sensex fell 1.01% to 83,630.69.",
+    "Of the 33 large-cap stocks tracked, 5 rose and 28 fell. Hindalco led the gainers (+1.22%) and TCS was the weakest (-3.92%)."
   ],
   "idx": [
     [
       "NIFTY 50",
-      25597.85,
-      -295.4,
-      -1.14
+      25670.0,
+      -223.25,
+      -0.86
     ],
     [
       "SENSEX",
-      83472.28,
-      -1010.8,
-      -1.2
+      83630.69,
+      -852.39,
+      -1.01
     ],
     [
       "BANK NIFTY",
-      63599.85,
-      -568.2,
-      -0.89
+      63785.55,
+      -382.5,
+      -0.6
     ]
   ],
   "stk": [
     [
       "TCS",
       "NSE: TCS",
-      2523.6,
-      -3.87
+      2522.3,
+      -3.92
     ],
     [
       "Infosys",
       "NSE: INFY",
-      1155.3,
-      -1.82
+      1156.0,
+      -1.76
     ],
     [
       "HCL Technologies",
       "NSE: HCLTECH",
-      1393.5,
-      -2.8
+      1395.0,
+      -2.69
     ],
     [
       "HDFC Bank",
       "NSE: HDFCBANK",
-      854.55,
-      -1.56
+      858.15,
+      -1.14
     ],
     [
       "Reliance Industries",
       "NSE: RELIANCE",
-      1343.5,
-      -1.87
+      1349.1,
+      -1.46
     ],
     [
       "Hindalco",
       "NSE: HINDALCO",
-      918.0,
-      0.85
+      921.4,
+      1.22
     ]
   ],
   "com": [
     [
       "USD / INR",
-      "93.07",
-      "&#9660; rupee weaker by 81 paise"
+      "92.98",
+      "&#9660; rupee weaker by 71 paise"
     ],
     [
       "Brent crude",
       "about $96 / barrel",
-      "&#9650; 1.2% higher on the day"
+      "&#9650; 1.6% higher on the day"
     ]
   ],
   "gain": [
     [
       "Hindalco",
-      0.85
-    ],
-    [
-      "ICICI Bank",
-      -0.08
+      1.22
     ],
     [
       "Bajaj Auto",
-      -0.13
+      0.58
+    ],
+    [
+      "Maruti Suzuki",
+      0.29
+    ],
+    [
+      "ICICI Bank",
+      0.24
     ],
     [
       "Mahindra & Mahindra",
-      -0.24
-    ],
-    [
-      "Bajaj Finance",
-      -0.29
+      0.18
     ]
   ],
   "lose": [
     [
       "TCS",
-      -3.87
+      -3.92
     ],
     [
       "HCL Technologies",
-      -2.8
-    ],
-    [
-      "UltraTech Cement",
-      -2.49
-    ],
-    [
-      "Bharti Airtel",
-      -2.36
+      -2.69
     ],
     [
       "Titan",
       -2.32
+    ],
+    [
+      "Bharti Airtel",
+      -2.26
+    ],
+    [
+      "Power Grid",
+      -2.04
     ]
   ]
 }
