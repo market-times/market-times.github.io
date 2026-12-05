@@ -1,5 +1,5 @@
 {
-  "asOf": "Friday, 04 December 2026 (updated 14:08 IST)",
+  "asOf": "Friday, 04 December 2026 (updated 23:06 IST)",
   "nifty": {
     "p": 25698.9,
     "c": 50.4,
@@ -7,7 +7,7 @@
   },
   "brief": [
     "The Nifty 50 rose 0.20% to 25,698.90, and the Sensex rose 0.52% to 83,796.94.",
-    "Of the 33 large-cap stocks tracked, 15 rose and 18 fell. HCL Technologies led the gainers (+4.37%) and UltraTech Cement was the weakest (-2.90%)."
+    "Of the 33 large-cap stocks tracked, 16 rose and 17 fell. HCL Technologies led the gainers (+4.37%) and UltraTech Cement was the weakest (-2.90%)."
   ],
   "idx": [
     [
@@ -85,6 +85,10 @@
       4.37
     ],
     [
+      "Wipro",
+      2.59
+    ],
+    [
       "Axis Bank",
       2.52
     ],
@@ -95,10 +99,6 @@
     [
       "Tech Mahindra",
       2.0
-    ],
-    [
-      "TCS",
-      1.84
     ]
   ],
   "lose": [
