@@ -1,126 +1,126 @@
 {
-  "asOf": "Thursday, 03 December 2026 (updated 05:53 IST)",
+  "asOf": "Friday, 04 December 2026 (updated 14:08 IST)",
   "nifty": {
-    "p": 25648.5,
-    "c": -21.5,
-    "pc": -0.08
+    "p": 25698.9,
+    "c": 50.4,
+    "pc": 0.2
   },
   "brief": [
-    "The Nifty 50 fell 0.08% to 25,648.50, and the Sensex fell 0.31% to 83,367.37.",
-    "Of the 33 large-cap stocks tracked, 12 rose and 21 fell. Bharat Electronics led the gainers (+1.60%) and State Bank of India was the weakest (-1.54%)."
+    "The Nifty 50 rose 0.20% to 25,698.90, and the Sensex rose 0.52% to 83,796.94.",
+    "Of the 33 large-cap stocks tracked, 15 rose and 18 fell. HCL Technologies led the gainers (+4.37%) and UltraTech Cement was the weakest (-2.90%)."
   ],
   "idx": [
     [
       "NIFTY 50",
-      25648.5,
-      -21.5,
-      -0.08
+      25698.9,
+      50.4,
+      0.2
     ],
     [
       "SENSEX",
-      83367.37,
-      -263.32,
-      -0.31
+      83796.94,
+      429.57,
+      0.52
     ],
     [
       "BANK NIFTY",
-      63275.7,
-      -509.85,
-      -0.8
+      64118.75,
+      843.05,
+      1.33
     ]
   ],
   "stk": [
     [
       "TCS",
       "NSE: TCS",
-      2500.0,
-      -0.88
+      2546.0,
+      1.84
     ],
     [
       "Infosys",
       "NSE: INFY",
-      1151.8,
-      -0.36
+      1171.3,
+      1.69
     ],
     [
       "HCL Technologies",
       "NSE: HCLTECH",
-      1378.5,
-      -1.18
+      1438.8,
+      4.37
     ],
     [
       "HDFC Bank",
       "NSE: HDFCBANK",
-      862.0,
-      0.45
+      862.1,
+      0.01
     ],
     [
       "Reliance Industries",
       "NSE: RELIANCE",
-      1335.7,
-      -0.99
+      1341.6,
+      0.44
     ],
     [
       "Hindalco",
       "NSE: HINDALCO",
-      914.25,
-      -0.78
+      907.5,
+      -0.74
     ]
   ],
   "com": [
     [
       "USD / INR",
-      "92.25",
-      "&#9650; rupee stronger by 74 paise"
+      "92.98",
+      "&#9660; rupee weaker by 73 paise"
     ],
     [
       "Brent crude",
-      "about $91 / barrel",
-      "&#9660; 1.6% lower on the day"
+      "about $92 / barrel",
+      "&#9660; 1.4% lower on the day"
     ]
   ],
   "gain": [
     [
-      "Bharat Electronics",
-      1.6
+      "HCL Technologies",
+      4.37
     ],
     [
-      "ONGC",
-      1.1
+      "Axis Bank",
+      2.52
     ],
     [
-      "Hindustan Unilever",
-      0.8
+      "Kotak Mahindra Bank",
+      2.44
     ],
     [
-      "Bajaj Finance",
-      0.58
+      "Tech Mahindra",
+      2.0
     ],
     [
-      "Asian Paints",
-      0.51
+      "TCS",
+      1.84
     ]
   ],
   "lose": [
     [
-      "State Bank of India",
-      -1.54
+      "UltraTech Cement",
+      -2.9
     ],
     [
-      "ITC",
+      "Bajaj Finance",
+      -2.8
+    ],
+    [
+      "Sun Pharma",
       -1.48
     ],
     [
-      "UltraTech Cement",
-      -1.43
-    ],
-    [
-      "Wipro",
-      -1.28
-    ],
-    [
       "Bajaj Auto",
-      -1.19
+      -1.41
+    ],
+    [
+      "NTPC",
+      -1.32
     ]
   ]
 }
