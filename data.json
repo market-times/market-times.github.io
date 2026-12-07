@@ -1,126 +1,126 @@
 {
-  "asOf": "Monday, 07 December 2026 (updated 09:24 IST)",
+  "asOf": "Monday, 07 December 2026 (updated 19:58 IST)",
   "nifty": {
-    "p": 25743.9,
-    "c": 45.0,
-    "pc": 0.18
+    "p": 25921.2,
+    "c": 222.3,
+    "pc": 0.87
   },
   "brief": [
-    "The Nifty 50 rose 0.18% to 25,743.90, and the Sensex rose 0.52% to 83,796.94.",
-    "Of the 33 large-cap stocks tracked, 21 rose and 12 fell. Tech Mahindra led the gainers (+2.82%) and Reliance Industries was the weakest (-1.17%)."
+    "The Nifty 50 rose 0.87% to 25,921.20, and the Sensex rose 0.48% to 84,199.85.",
+    "Of the 33 large-cap stocks tracked, 28 rose and 5 fell. Tech Mahindra led the gainers (+5.38%) and Kotak Mahindra Bank was the weakest (-1.42%)."
   ],
   "idx": [
     [
       "NIFTY 50",
-      25743.9,
-      45.0,
-      0.18
+      25921.2,
+      222.3,
+      0.87
     ],
     [
       "SENSEX",
-      83796.94,
-      429.57,
-      0.52
+      84199.85,
+      402.91,
+      0.48
     ],
     [
       "BANK NIFTY",
-      64079.0,
-      -39.75,
-      -0.06
+      64265.6,
+      146.85,
+      0.23
     ]
   ],
   "stk": [
     [
       "TCS",
       "NSE: TCS",
-      2612.0,
-      2.59
+      2664.6,
+      4.66
     ],
     [
       "Infosys",
       "NSE: INFY",
-      1203.3,
-      2.73
+      1221.9,
+      4.32
     ],
     [
       "HCL Technologies",
       "NSE: HCLTECH",
-      1474.2,
-      2.46
+      1512.0,
+      5.09
     ],
     [
       "HDFC Bank",
       "NSE: HDFCBANK",
-      864.2,
-      0.24
+      869.0,
+      0.8
     ],
     [
       "Reliance Industries",
       "NSE: RELIANCE",
-      1325.9,
-      -1.17
+      1339.0,
+      -0.19
     ],
     [
       "Hindalco",
       "NSE: HINDALCO",
-      916.65,
-      1.01
+      925.9,
+      2.03
     ]
   ],
   "com": [
     [
       "USD / INR",
-      "92.87",
-      "&#9660; rupee weaker by 62 paise"
+      "92.71",
+      "&#9660; rupee weaker by 46 paise"
     ],
     [
       "Brent crude",
-      "about $93 / barrel",
-      "&#9650; 1.4% higher on the day"
+      "about $92 / barrel",
+      "&#9650; 0.6% higher on the day"
     ]
   ],
   "gain": [
     [
       "Tech Mahindra",
-      2.82
-    ],
-    [
-      "Infosys",
-      2.73
-    ],
-    [
-      "TCS",
-      2.59
+      5.38
     ],
     [
       "HCL Technologies",
-      2.46
+      5.09
     ],
     [
-      "Wipro",
-      2.2
+      "TCS",
+      4.66
+    ],
+    [
+      "Infosys",
+      4.32
+    ],
+    [
+      "JSW Steel",
+      3.32
     ]
   ],
   "lose": [
     [
-      "Reliance Industries",
-      -1.17
+      "Kotak Mahindra Bank",
+      -1.42
     ],
     [
-      "Kotak Mahindra Bank",
-      -0.82
+      "Asian Paints",
+      -0.9
     ],
     [
       "ICICI Bank",
-      -0.57
-    ],
-    [
-      "Bharti Airtel",
-      -0.32
+      -0.65
     ],
     [
       "Mahindra & Mahindra",
-      -0.3
+      -0.44
+    ],
+    [
+      "Reliance Industries",
+      -0.19
     ]
   ]
 }
