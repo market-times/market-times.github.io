@@ -1,13 +1,13 @@
 {
-  "asOf": "Tuesday, 08 December 2026 (updated 20:31 IST)",
+  "asOf": "Tuesday, 08 December 2026 (updated 07:02 IST)",
   "nifty": {
     "p": 25935.35,
     "c": 14.15,
     "pc": 0.05
   },
   "brief": [
-    "The Nifty 50 rose 0.05% to 25,935.35, and the Sensex rose 0.07% to 84,539.02.",
-    "Of the 33 large-cap stocks tracked, 18 rose and 15 fell. Titan led the gainers (+3.43%) and Bharat Electronics was the weakest (-2.77%)."
+    "The Nifty 50 rose 0.05% to 25,935.35, and the Sensex fell 0.08% to 84,406.94.",
+    "Of the 33 large-cap stocks tracked, 28 rose and 5 fell. Tech Mahindra led the gainers (+5.38%) and Kotak Mahindra Bank was the weakest (-1.42%)."
   ],
   "idx": [
     [
@@ -18,9 +18,9 @@
     ],
     [
       "SENSEX",
-      84539.02,
-      60.89,
-      0.07
+      84406.94,
+      -71.2,
+      -0.08
     ],
     [
       "BANK NIFTY",
@@ -33,94 +33,94 @@
     [
       "TCS",
       "NSE: TCS",
-      2667.1,
-      0.09
+      2664.6,
+      4.66
     ],
     [
       "Infosys",
       "NSE: INFY",
-      1228.9,
-      0.57
+      1221.9,
+      4.32
     ],
     [
       "HCL Technologies",
       "NSE: HCLTECH",
-      1555.0,
-      2.84
+      1512.0,
+      5.09
     ],
     [
       "HDFC Bank",
       "NSE: HDFCBANK",
-      870.9,
-      0.22
+      869.0,
+      0.8
     ],
     [
       "Reliance Industries",
       "NSE: RELIANCE",
-      1327.1,
-      -0.89
+      1339.0,
+      -0.19
     ],
     [
       "Hindalco",
       "NSE: HINDALCO",
-      924.7,
-      -0.13
+      925.9,
+      2.03
     ]
   ],
   "com": [
     [
       "USD / INR",
       "92.53",
-      "&#9650; rupee stronger by 45 paise"
+      "&#9650; rupee stronger by 20 paise"
     ],
     [
       "Brent crude",
-      "about $90 / barrel",
-      "&#9650; 0.2% higher on the day"
+      "about $91 / barrel",
+      "&#9650; 0.9% higher on the day"
     ]
   ],
   "gain": [
     [
-      "Titan",
-      3.43
+      "Tech Mahindra",
+      5.38
     ],
     [
       "HCL Technologies",
-      2.84
+      5.09
     ],
     [
-      "UltraTech Cement",
-      1.96
+      "TCS",
+      4.66
     ],
     [
-      "Tata Steel",
-      1.91
+      "Infosys",
+      4.32
     ],
     [
-      "Asian Paints",
-      1.83
+      "JSW Steel",
+      3.32
     ]
   ],
   "lose": [
     [
-      "Bharat Electronics",
-      -2.77
+      "Kotak Mahindra Bank",
+      -1.42
     ],
     [
-      "NTPC",
-      -1.9
+      "Asian Paints",
+      -0.9
     ],
     [
-      "Axis Bank",
-      -1.86
+      "ICICI Bank",
+      -0.65
     ],
     [
-      "Adani Enterprises",
-      -1.8
+      "Mahindra & Mahindra",
+      -0.44
     ],
     [
-      "Bharti Airtel",
-      -1.03
+      "Reliance Industries",
+      -0.19
     ]
   ]
 }
