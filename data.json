@@ -1,5 +1,5 @@
 {
-  "asOf": "Friday, 11 December 2026 (updated 09:23 IST)",
+  "asOf": "Friday, 11 December 2026 (updated 00:37 IST)",
   "nifty": {
     "p": 25921.8,
     "c": 202.35,
@@ -7,7 +7,7 @@
   },
   "brief": [
     "The Nifty 50 rose 0.79% to 25,921.80, and the Sensex rose 0.91% to 84,605.19.",
-    "Of the 33 large-cap stocks tracked, 6 rose and 27 fell. Bharat Electronics led the gainers (+1.85%) and Reliance Industries was the weakest (-3.48%)."
+    "Of the 33 large-cap stocks tracked, 21 rose and 12 fell. Axis Bank led the gainers (+3.05%) and Infosys was the weakest (-1.95%)."
   ],
   "idx": [
     [
@@ -33,38 +33,38 @@
     [
       "TCS",
       "NSE: TCS",
-      2670.1,
-      -0.85
+      2646.6,
+      -0.88
     ],
     [
       "Infosys",
       "NSE: INFY",
-      1228.0,
-      -1.98
+      1204.0,
+      -1.95
     ],
     [
       "HCL Technologies",
       "NSE: HCLTECH",
-      1556.5,
-      -3.0
+      1536.1,
+      -1.31
     ],
     [
       "HDFC Bank",
       "NSE: HDFCBANK",
-      854.0,
-      -1.44
+      867.65,
+      1.6
     ],
     [
       "Reliance Industries",
       "NSE: RELIANCE",
-      1278.8,
-      -3.48
+      1284.7,
+      0.46
     ],
     [
       "Hindalco",
       "NSE: HINDALCO",
-      910.4,
-      -1.92
+      905.45,
+      -0.54
     ]
   ],
   "com": [
@@ -75,52 +75,52 @@
     ],
     [
       "Brent crude",
-      "about $83 / barrel",
-      "&#9660; 8.3% lower on the day"
+      "about $85 / barrel",
+      "&#9660; 6.0% lower on the day"
     ]
   ],
   "gain": [
     [
-      "Bharat Electronics",
-      1.85
+      "Axis Bank",
+      3.05
+    ],
+    [
+      "Bajaj Auto",
+      2.2
     ],
     [
       "Mahindra & Mahindra",
-      1.19
+      2.17
     ],
     [
-      "Maruti Suzuki",
-      1.18
+      "Bajaj Finance",
+      2.11
     ],
     [
-      "Titan",
-      1.01
-    ],
-    [
-      "Axis Bank",
-      0.4
+      "Kotak Mahindra Bank",
+      2.06
     ]
   ],
   "lose": [
     [
-      "Reliance Industries",
-      -3.48
+      "Infosys",
+      -1.95
     ],
     [
-      "JSW Steel",
-      -3.21
+      "Adani Enterprises",
+      -1.48
     ],
     [
       "HCL Technologies",
-      -3.0
+      -1.31
     ],
     [
       "Wipro",
-      -2.09
+      -1.14
     ],
     [
-      "Infosys",
-      -1.98
+      "Hindustan Unilever",
+      -0.95
     ]
   ]
 }
