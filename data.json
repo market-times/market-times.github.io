@@ -1,126 +1,126 @@
 {
-  "asOf": "Thursday, 17 December 2026 (updated 09:25 IST)",
+  "asOf": "Thursday, 17 December 2026 (updated 16:12 IST)",
   "nifty": {
-    "p": 25566.45,
-    "c": -100.25,
-    "pc": -0.39
+    "p": 25660.25,
+    "c": -6.45,
+    "pc": -0.03
   },
   "brief": [
-    "The Nifty 50 fell 0.39% to 25,566.45, and the Sensex fell 1.09% to 83,537.32.",
-    "Of the 33 large-cap stocks tracked, 11 rose and 22 fell. Nestle India led the gainers (+0.75%) and Bajaj Auto was the weakest (-3.29%)."
+    "The Nifty 50 fell 0.03% to 25,660.25, and the Sensex fell 0.01% to 83,527.41.",
+    "Of the 33 large-cap stocks tracked, 12 rose and 21 fell. ITC led the gainers (+1.91%) and Infosys was the weakest (-2.89%)."
   ],
   "idx": [
     [
       "NIFTY 50",
-      25566.45,
-      -100.25,
-      -0.39
+      25660.25,
+      -6.45,
+      -0.03
     ],
     [
       "SENSEX",
-      83537.32,
-      -922.59,
-      -1.09
+      83527.41,
+      -9.91,
+      -0.01
     ],
     [
       "BANK NIFTY",
-      63171.2,
-      -79.75,
-      -0.13
+      63579.75,
+      328.8,
+      0.52
     ]
   ],
   "stk": [
     [
       "TCS",
       "NSE: TCS",
-      2544.2,
-      -0.7
+      2495.0,
+      -2.62
     ],
     [
       "Infosys",
       "NSE: INFY",
-      1110.9,
-      -1.5
+      1095.2,
+      -2.89
     ],
     [
       "HCL Technologies",
       "NSE: HCLTECH",
-      1459.6,
-      -0.16
+      1433.5,
+      -1.95
     ],
     [
       "HDFC Bank",
       "NSE: HDFCBANK",
-      866.55,
-      -1.42
+      877.5,
+      -0.17
     ],
     [
       "Reliance Industries",
       "NSE: RELIANCE",
-      1242.6,
-      0.21
+      1244.0,
+      0.32
     ],
     [
       "Hindalco",
       "NSE: HINDALCO",
-      924.0,
-      -0.11
+      914.15,
+      -1.17
     ]
   ],
   "com": [
     [
       "USD / INR",
-      "92.30",
-      "&#9660; rupee weaker by 29 paise"
+      "92.29",
+      "&#9660; rupee weaker by 28 paise"
     ],
     [
       "Brent crude",
       "about $86 / barrel",
-      "&#9650; 3.8% higher on the day"
+      "&#9660; 0.3% lower on the day"
     ]
   ],
   "gain": [
     [
-      "Nestle India",
-      0.75
+      "ITC",
+      1.91
+    ],
+    [
+      "ICICI Bank",
+      1.6
     ],
     [
       "Coal India",
-      0.69
+      1.33
     ],
     [
-      "Bharat Electronics",
-      0.64
+      "Power Grid",
+      1.1
     ],
     [
-      "ONGC",
-      0.52
-    ],
-    [
-      "Kotak Mahindra Bank",
-      0.51
+      "Bharti Airtel",
+      0.85
     ]
   ],
   "lose": [
     [
-      "Bajaj Auto",
-      -3.29
-    ],
-    [
-      "Axis Bank",
-      -1.64
-    ],
-    [
       "Infosys",
-      -1.5
+      -2.89
     ],
     [
-      "HDFC Bank",
-      -1.42
+      "TCS",
+      -2.62
     ],
     [
-      "Maruti Suzuki",
-      -0.85
+      "HCL Technologies",
+      -1.95
+    ],
+    [
+      "Bajaj Auto",
+      -1.61
+    ],
+    [
+      "Tech Mahindra",
+      -1.43
     ]
   ]
 }
