@@ -1,77 +1,77 @@
 {
-  "asOf": "Friday, 18 December 2026 (updated 11:32 IST)",
+  "asOf": "Friday, 18 December 2026 (updated 19:00 IST)",
   "nifty": {
-    "p": 25746.6,
-    "c": 86.35,
-    "pc": 0.34
+    "p": 25728.55,
+    "c": 68.3,
+    "pc": 0.27
   },
   "brief": [
-    "The Nifty 50 rose 0.34% to 25,746.60, and the Sensex rose 0.30% to 83,837.15.",
-    "Of the 33 large-cap stocks tracked, 17 rose and 16 fell. Sun Pharma led the gainers (+3.71%) and HCL Technologies was the weakest (-2.39%)."
+    "The Nifty 50 rose 0.27% to 25,728.55, and the Sensex rose 0.39% to 83,912.12.",
+    "Of the 33 large-cap stocks tracked, 22 rose and 11 fell. Sun Pharma led the gainers (+4.62%) and Bharti Airtel was the weakest (-1.75%)."
   ],
   "idx": [
     [
       "NIFTY 50",
-      25746.6,
-      86.35,
-      0.34
+      25728.55,
+      68.3,
+      0.27
     ],
     [
       "SENSEX",
-      83837.15,
-      250.6,
-      0.3
+      83912.12,
+      325.57,
+      0.39
     ],
     [
       "BANK NIFTY",
-      63817.5,
-      237.75,
-      0.37
+      63909.6,
+      329.85,
+      0.52
     ]
   ],
   "stk": [
     [
       "TCS",
       "NSE: TCS",
-      2505.4,
-      0.42
+      2540.0,
+      1.8
     ],
     [
       "Infosys",
       "NSE: INFY",
-      1105.8,
-      0.97
+      1098.9,
+      0.34
     ],
     [
       "HCL Technologies",
       "NSE: HCLTECH",
-      1427.0,
-      -2.39
+      1446.1,
+      0.88
     ],
     [
       "HDFC Bank",
       "NSE: HDFCBANK",
-      875.25,
-      -0.26
+      876.45,
+      -0.12
     ],
     [
       "Reliance Industries",
       "NSE: RELIANCE",
-      1256.5,
-      1.0
+      1246.0,
+      0.16
     ],
     [
       "Hindalco",
       "NSE: HINDALCO",
-      931.55,
-      0.71
+      925.6,
+      1.25
     ]
   ],
   "com": [
     [
       "USD / INR",
-      "92.35",
-      "&#9660; rupee weaker by 26 paise"
+      "92.31",
+      "&#9660; rupee weaker by 21 paise"
     ],
     [
       "Brent crude",
@@ -82,45 +82,45 @@
   "gain": [
     [
       "Sun Pharma",
-      3.71
-    ],
-    [
-      "Larsen & Toubro",
-      1.38
+      4.62
     ],
     [
       "Tech Mahindra",
-      1.33
+      3.15
     ],
     [
       "State Bank of India",
-      1.26
+      2.7
     ],
     [
-      "ONGC",
-      1.09
+      "TCS",
+      1.8
+    ],
+    [
+      "Bajaj Finance",
+      1.44
     ]
   ],
   "lose": [
     [
-      "HCL Technologies",
-      -2.39
+      "Bharti Airtel",
+      -1.75
     ],
     [
-      "Hindustan Unilever",
-      -0.91
+      "Axis Bank",
+      -1.7
+    ],
+    [
+      "ICICI Bank",
+      -1.4
+    ],
+    [
+      "Bharat Electronics",
+      -0.9
     ],
     [
       "Asian Paints",
-      -0.85
-    ],
-    [
-      "Maruti Suzuki",
-      -0.78
-    ],
-    [
-      "UltraTech Cement",
-      -0.56
+      -0.89
     ]
   ]
 }
