@@ -1,31 +1,31 @@
 {
-  "asOf": "Friday, 18 December 2026 (updated 19:00 IST)",
+  "asOf": "Thursday, 17 December 2026 (updated 00:01 IST)",
   "nifty": {
-    "p": 25728.55,
-    "c": 68.3,
-    "pc": 0.27
+    "p": 25660.25,
+    "c": -6.45,
+    "pc": -0.03
   },
   "brief": [
-    "The Nifty 50 rose 0.27% to 25,728.55, and the Sensex rose 0.39% to 83,912.12.",
-    "Of the 33 large-cap stocks tracked, 22 rose and 11 fell. Sun Pharma led the gainers (+4.62%) and Bharti Airtel was the weakest (-1.75%)."
+    "The Nifty 50 fell 0.03% to 25,660.25, and the Sensex rose 0.06% to 83,586.55.",
+    "Of the 33 large-cap stocks tracked, 12 rose and 21 fell. ITC led the gainers (+1.91%) and Infosys was the weakest (-2.89%)."
   ],
   "idx": [
     [
       "NIFTY 50",
-      25728.55,
-      68.3,
-      0.27
+      25660.25,
+      -6.45,
+      -0.03
     ],
     [
       "SENSEX",
-      83912.12,
-      325.57,
-      0.39
+      83586.55,
+      49.23,
+      0.06
     ],
     [
       "BANK NIFTY",
-      63909.6,
-      329.85,
+      63579.75,
+      328.8,
       0.52
     ]
   ],
@@ -33,94 +33,94 @@
     [
       "TCS",
       "NSE: TCS",
-      2540.0,
-      1.8
+      2495.0,
+      -2.62
     ],
     [
       "Infosys",
       "NSE: INFY",
-      1098.9,
-      0.34
+      1095.2,
+      -2.89
     ],
     [
       "HCL Technologies",
       "NSE: HCLTECH",
-      1446.1,
-      0.88
+      1433.5,
+      -1.95
     ],
     [
       "HDFC Bank",
       "NSE: HDFCBANK",
-      876.45,
-      -0.12
+      877.5,
+      -0.17
     ],
     [
       "Reliance Industries",
       "NSE: RELIANCE",
-      1246.0,
-      0.16
+      1244.0,
+      0.32
     ],
     [
       "Hindalco",
       "NSE: HINDALCO",
-      925.6,
-      1.25
+      914.15,
+      -1.17
     ]
   ],
   "com": [
     [
       "USD / INR",
-      "92.31",
-      "&#9660; rupee weaker by 21 paise"
+      "92.29",
+      "&#9660; rupee weaker by 20 paise"
     ],
     [
       "Brent crude",
-      "about $87 / barrel",
-      "&#9660; 2.5% lower on the day"
+      "about $88 / barrel",
+      "&#9660; 1.8% lower on the day"
     ]
   ],
   "gain": [
     [
-      "Sun Pharma",
-      4.62
+      "ITC",
+      1.91
     ],
     [
-      "Tech Mahindra",
-      3.15
+      "ICICI Bank",
+      1.6
     ],
     [
-      "State Bank of India",
-      2.7
+      "Coal India",
+      1.33
     ],
     [
-      "TCS",
-      1.8
+      "Power Grid",
+      1.1
     ],
     [
-      "Bajaj Finance",
-      1.44
+      "Bharti Airtel",
+      0.85
     ]
   ],
   "lose": [
     [
-      "Bharti Airtel",
-      -1.75
+      "Infosys",
+      -2.89
     ],
     [
-      "Axis Bank",
-      -1.7
+      "TCS",
+      -2.62
     ],
     [
-      "ICICI Bank",
-      -1.4
+      "HCL Technologies",
+      -1.95
     ],
     [
-      "Bharat Electronics",
-      -0.9
+      "Bajaj Auto",
+      -1.61
     ],
     [
-      "Asian Paints",
-      -0.89
+      "Tech Mahindra",
+      -1.43
     ]
   ]
 }
