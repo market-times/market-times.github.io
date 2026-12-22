@@ -1,13 +1,13 @@
 {
-  "asOf": "Monday, 21 December 2026 (updated 21:50 IST)",
+  "asOf": "Monday, 21 December 2026 (updated 03:14 IST)",
   "nifty": {
     "p": 25562.55,
     "c": -166.0,
     "pc": -0.65
   },
   "brief": [
-    "The Nifty 50 fell 0.65% to 25,562.55, and the Sensex fell 0.63% to 82,756.25.",
-    "Of the 33 large-cap stocks tracked, 14 rose and 19 fell. Titan led the gainers (+1.22%) and Asian Paints was the weakest (-2.55%)."
+    "The Nifty 50 fell 0.65% to 25,562.55, and the Sensex fell 0.45% to 83,277.82.",
+    "Of the 33 large-cap stocks tracked, 12 rose and 21 fell. Titan led the gainers (+1.70%) and Adani Enterprises was the weakest (-5.03%)."
   ],
   "idx": [
     [
@@ -18,9 +18,9 @@
     ],
     [
       "SENSEX",
-      82756.25,
-      -521.57,
-      -0.63
+      83277.82,
+      -376.58,
+      -0.45
     ],
     [
       "BANK NIFTY",
@@ -33,38 +33,38 @@
     [
       "TCS",
       "NSE: TCS",
-      2533.0,
-      0.77
+      2513.7,
+      -1.04
     ],
     [
       "Infosys",
       "NSE: INFY",
-      1118.1,
-      0.28
+      1115.0,
+      1.47
     ],
     [
       "HCL Technologies",
       "NSE: HCLTECH",
-      1443.1,
-      -0.59
+      1451.7,
+      0.39
     ],
     [
       "HDFC Bank",
       "NSE: HDFCBANK",
-      864.7,
-      -0.43
+      868.45,
+      -0.91
     ],
     [
       "Reliance Industries",
       "NSE: RELIANCE",
-      1235.0,
-      -0.04
+      1235.5,
+      -0.84
     ],
     [
       "Hindalco",
       "NSE: HINDALCO",
-      921.5,
-      0.16
+      920.0,
+      -0.61
     ]
   ],
   "com": [
@@ -75,52 +75,52 @@
     ],
     [
       "Brent crude",
-      "about $91 / barrel",
-      "&#9650; 0.8% higher on the day"
+      "about $92 / barrel",
+      "&#9650; 1.0% higher on the day"
     ]
   ],
   "gain": [
     [
       "Titan",
-      1.22
+      1.7
     ],
     [
-      "JSW Steel",
-      1.13
+      "Bharat Electronics",
+      1.66
     ],
     [
-      "TCS",
-      0.77
+      "Wipro",
+      1.5
     ],
     [
-      "Power Grid",
-      0.66
+      "Infosys",
+      1.47
     ],
     [
-      "UltraTech Cement",
-      0.46
+      "Bharti Airtel",
+      0.72
     ]
   ],
   "lose": [
     [
-      "Asian Paints",
-      -2.55
+      "Adani Enterprises",
+      -5.03
     ],
     [
-      "Bajaj Finance",
-      -1.59
+      "UltraTech Cement",
+      -2.71
     ],
     [
-      "Kotak Mahindra Bank",
-      -1.48
+      "State Bank of India",
+      -2.61
     ],
     [
-      "Bharti Airtel",
-      -1.33
+      "JSW Steel",
+      -1.88
     ],
     [
-      "Hindustan Unilever",
-      -1.05
+      "ITC",
+      -1.31
     ]
   ]
 }
