@@ -1,32 +1,32 @@
 {
-  "asOf": "Monday, 21 December 2026 (updated 03:13 IST)",
+  "asOf": "Tuesday, 22 December 2026 (updated 07:33 IST)",
   "nifty": {
-    "p": 25562.55,
-    "c": -166.0,
-    "pc": -0.65
+    "p": 25465.2,
+    "c": -97.35,
+    "pc": -0.38
   },
   "brief": [
-    "The Nifty 50 fell 0.65% to 25,562.55, and the Sensex fell 0.45% to 83,277.82.",
+    "The Nifty 50 fell 0.38% to 25,465.20, and the Sensex fell 0.54% to 82,831.56.",
     "Of the 33 large-cap stocks tracked, 14 rose and 19 fell. Titan led the gainers (+1.22%) and Asian Paints was the weakest (-2.55%)."
   ],
   "idx": [
     [
       "NIFTY 50",
-      25562.55,
-      -166.0,
-      -0.65
+      25465.2,
+      -97.35,
+      -0.38
     ],
     [
       "SENSEX",
-      83277.82,
-      -376.58,
-      -0.45
+      82831.56,
+      -446.26,
+      -0.54
     ],
     [
       "BANK NIFTY",
-      62906.95,
-      -1002.65,
-      -1.57
+      62739.0,
+      -167.95,
+      -0.27
     ]
   ],
   "stk": [
@@ -71,12 +71,12 @@
     [
       "USD / INR",
       "92.83",
-      "&#9660; rupee weaker by 46 paise"
+      "&#9660; rupee weaker by 9 paise"
     ],
     [
       "Brent crude",
       "about $88 / barrel",
-      "&#9660; 6.0% lower on the day"
+      "&#9660; 5.9% lower on the day"
     ]
   ],
   "gain": [
