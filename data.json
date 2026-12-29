@@ -1,126 +1,126 @@
 {
-  "asOf": "Thursday, 24 December 2026 (updated 01:58 IST)",
+  "asOf": "Monday, 28 December 2026 (updated 08:49 IST)",
   "nifty": {
-    "p": 25280.4,
-    "c": -245.6,
-    "pc": -0.96
+    "p": 25390.65,
+    "c": 110.25,
+    "pc": 0.44
   },
   "brief": [
-    "The Nifty 50 fell 0.96% to 25,280.40, and the Sensex fell 0.95% to 82,179.20.",
-    "Of the 33 large-cap stocks tracked, 6 rose and 27 fell. Adani Enterprises led the gainers (+1.19%) and Tech Mahindra was the weakest (-3.61%)."
+    "The Nifty 50 rose 0.44% to 25,390.65, and the Sensex rose 0.41% to 82,519.08.",
+    "Of the 33 large-cap stocks tracked, 23 rose and 10 fell. Tech Mahindra led the gainers (+1.52%) and Asian Paints was the weakest (-1.79%)."
   ],
   "idx": [
     [
       "NIFTY 50",
-      25280.4,
-      -245.6,
-      -0.96
+      25390.65,
+      110.25,
+      0.44
     ],
     [
       "SENSEX",
-      82179.2,
-      -786.12,
-      -0.95
+      82519.08,
+      339.88,
+      0.41
     ],
     [
       "BANK NIFTY",
-      62977.1,
-      -13.4,
-      -0.02
+      63391.75,
+      414.65,
+      0.66
     ]
   ],
   "stk": [
     [
       "TCS",
       "NSE: TCS",
-      2474.9,
-      -1.0
+      2492.4,
+      0.71
     ],
     [
       "Infosys",
       "NSE: INFY",
-      1083.5,
-      -2.03
+      1093.3,
+      0.9
     ],
     [
       "HCL Technologies",
       "NSE: HCLTECH",
-      1394.0,
-      -2.18
+      1410.0,
+      1.15
     ],
     [
       "HDFC Bank",
       "NSE: HDFCBANK",
-      859.8,
-      -0.6
+      857.55,
+      -0.26
     ],
     [
       "Reliance Industries",
       "NSE: RELIANCE",
-      1228.8,
-      -0.5
+      1230.4,
+      0.13
     ],
     [
       "Hindalco",
       "NSE: HINDALCO",
-      919.55,
-      0.2
+      918.0,
+      -0.17
     ]
   ],
   "com": [
     [
       "USD / INR",
-      "93.48",
-      "&#9660; rupee weaker by 63 paise"
+      "92.84",
+      "&#9650; rupee stronger by 1 paise"
     ],
     [
       "Brent crude",
-      "about $88 / barrel",
-      "&#9660; 2.8% lower on the day"
+      "about $89 / barrel",
+      "&#9660; 2.1% lower on the day"
     ]
   ],
   "gain": [
     [
-      "Adani Enterprises",
-      1.19
+      "Tech Mahindra",
+      1.52
     ],
     [
-      "Bajaj Auto",
-      0.34
+      "Kotak Mahindra Bank",
+      1.32
     ],
     [
-      "Hindalco",
-      0.2
+      "HCL Technologies",
+      1.15
     ],
     [
-      "JSW Steel",
-      0.17
+      "Hindustan Unilever",
+      1.13
     ],
     [
-      "Coal India",
-      0.16
+      "ICICI Bank",
+      0.98
     ]
   ],
   "lose": [
     [
-      "Tech Mahindra",
-      -3.61
+      "Asian Paints",
+      -1.79
     ],
     [
-      "Hindustan Unilever",
-      -2.92
+      "Titan",
+      -1.42
     ],
     [
-      "Bharat Electronics",
-      -2.72
+      "UltraTech Cement",
+      -1.11
     ],
     [
-      "Wipro",
-      -2.64
+      "Bajaj Finance",
+      -1.1
     ],
     [
-      "Bharti Airtel",
-      -2.51
+      "Sun Pharma",
+      -1.09
     ]
   ]
 }
