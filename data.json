@@ -1,126 +1,126 @@
 {
-  "asOf": "Wednesday, 30 December 2026 (updated 14:19 IST)",
+  "asOf": "Wednesday, 30 December 2026 (updated 22:11 IST)",
   "nifty": {
-    "p": 25099.25,
-    "c": -175.6,
-    "pc": -0.69
+    "p": 25078.65,
+    "c": -196.2,
+    "pc": -0.78
   },
   "brief": [
-    "The Nifty 50 fell 0.69% to 25,099.25, and the Sensex fell 0.66% to 81,636.94.",
-    "Of the 33 large-cap stocks tracked, 7 rose and 26 fell. TCS led the gainers (+1.21%) and Hindalco was the weakest (-2.48%)."
+    "The Nifty 50 fell 0.78% to 25,078.65, and the Sensex fell 0.66% to 81,642.69.",
+    "Of the 33 large-cap stocks tracked, 15 rose and 18 fell. Power Grid led the gainers (+2.62%) and Hindalco was the weakest (-2.96%)."
   ],
   "idx": [
     [
       "NIFTY 50",
-      25099.25,
-      -175.6,
-      -0.69
+      25078.65,
+      -196.2,
+      -0.78
     ],
     [
       "SENSEX",
-      81636.94,
-      -545.04,
+      81642.69,
+      -539.29,
       -0.66
     ],
     [
       "BANK NIFTY",
-      62591.45,
-      -258.3,
-      -0.41
+      62653.45,
+      -196.3,
+      -0.31
     ]
   ],
   "stk": [
     [
       "TCS",
       "NSE: TCS",
-      2500.5,
-      1.21
+      2432.4,
+      -1.55
     ],
     [
       "Infosys",
       "NSE: INFY",
-      1085.0,
-      -0.32
+      1088.0,
+      -0.05
     ],
     [
       "HCL Technologies",
       "NSE: HCLTECH",
-      1411.4,
-      0.82
+      1397.0,
+      -0.21
     ],
     [
       "HDFC Bank",
       "NSE: HDFCBANK",
-      835.6,
-      -1.78
+      831.8,
+      -2.23
     ],
     [
       "Reliance Industries",
       "NSE: RELIANCE",
-      1209.8,
-      -0.92
+      1220.7,
+      -0.02
     ],
     [
       "Hindalco",
       "NSE: HINDALCO",
-      879.3,
-      -2.48
+      875.05,
+      -2.96
     ]
   ],
   "com": [
     [
       "USD / INR",
       "93.68",
-      "&#9660; rupee weaker by 19 paise"
+      "&#9660; rupee weaker by 18 paise"
     ],
     [
       "Brent crude",
-      "about $86 / barrel",
-      "&#9660; 3.8% lower on the day"
+      "about $85 / barrel",
+      "&#9660; 5.0% lower on the day"
     ]
   ],
   "gain": [
     [
-      "TCS",
-      1.21
+      "Power Grid",
+      2.62
     ],
     [
-      "HCL Technologies",
-      0.82
+      "Wipro",
+      2.6
     ],
     [
-      "Kotak Mahindra Bank",
-      0.54
+      "UltraTech Cement",
+      2.39
     ],
     [
-      "Tech Mahindra",
-      0.33
+      "Bajaj Finance",
+      2.3
     ],
     [
-      "Maruti Suzuki",
-      0.32
+      "Sun Pharma",
+      1.79
     ]
   ],
   "lose": [
     [
       "Hindalco",
-      -2.48
-    ],
-    [
-      "Tata Steel",
-      -2.34
+      -2.96
     ],
     [
       "JSW Steel",
-      -2.04
+      -2.43
     ],
     [
-      "Adani Enterprises",
-      -1.85
+      "HDFC Bank",
+      -2.23
     ],
     [
-      "NTPC",
-      -1.78
+      "Hindustan Unilever",
+      -2.15
+    ],
+    [
+      "Kotak Mahindra Bank",
+      -1.88
     ]
   ]
 }
