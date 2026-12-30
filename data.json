@@ -1,70 +1,70 @@
 {
-  "asOf": "Wednesday, 30 December 2026 (updated 22:11 IST)",
+  "asOf": "Tuesday, 29 December 2026 (updated 04:05 IST)",
   "nifty": {
-    "p": 25078.65,
-    "c": -196.2,
-    "pc": -0.78
+    "p": 25274.85,
+    "c": -115.8,
+    "pc": -0.46
   },
   "brief": [
-    "The Nifty 50 fell 0.78% to 25,078.65, and the Sensex fell 0.66% to 81,642.69.",
-    "Of the 33 large-cap stocks tracked, 15 rose and 18 fell. Power Grid led the gainers (+2.62%) and Hindalco was the weakest (-2.96%)."
+    "The Nifty 50 fell 0.46% to 25,274.85, and the Sensex fell 0.41% to 82,181.98.",
+    "Of the 33 large-cap stocks tracked, 10 rose and 23 fell. Bajaj Auto led the gainers (+0.94%) and Bharat Electronics was the weakest (-3.33%)."
   ],
   "idx": [
     [
       "NIFTY 50",
-      25078.65,
-      -196.2,
-      -0.78
+      25274.85,
+      -115.8,
+      -0.46
     ],
     [
       "SENSEX",
-      81642.69,
-      -539.29,
-      -0.66
+      82181.98,
+      -337.1,
+      -0.41
     ],
     [
       "BANK NIFTY",
-      62653.45,
-      -196.3,
-      -0.31
+      62849.75,
+      -542.0,
+      -0.86
     ]
   ],
   "stk": [
     [
       "TCS",
       "NSE: TCS",
-      2432.4,
-      -1.55
+      2470.7,
+      -0.87
     ],
     [
       "Infosys",
       "NSE: INFY",
-      1088.0,
-      -0.05
+      1088.5,
+      -0.44
     ],
     [
       "HCL Technologies",
       "NSE: HCLTECH",
-      1397.0,
-      -0.21
+      1399.9,
+      -0.72
     ],
     [
       "HDFC Bank",
       "NSE: HDFCBANK",
-      831.8,
-      -2.23
+      850.75,
+      -0.79
     ],
     [
       "Reliance Industries",
       "NSE: RELIANCE",
-      1220.7,
-      -0.02
+      1221.0,
+      -0.76
     ],
     [
       "Hindalco",
       "NSE: HINDALCO",
-      875.05,
-      -2.96
+      901.7,
+      -1.78
     ]
   ],
   "com": [
@@ -76,51 +76,51 @@
     [
       "Brent crude",
       "about $85 / barrel",
-      "&#9660; 5.0% lower on the day"
+      "&#9660; 4.4% lower on the day"
     ]
   ],
   "gain": [
     [
-      "Power Grid",
-      2.62
-    ],
-    [
-      "Wipro",
-      2.6
-    ],
-    [
-      "UltraTech Cement",
-      2.39
-    ],
-    [
-      "Bajaj Finance",
-      2.3
+      "Bajaj Auto",
+      0.94
     ],
     [
       "Sun Pharma",
-      1.79
+      0.86
+    ],
+    [
+      "JSW Steel",
+      0.69
+    ],
+    [
+      "Bharti Airtel",
+      0.39
+    ],
+    [
+      "ITC",
+      0.29
     ]
   ],
   "lose": [
     [
+      "Bharat Electronics",
+      -3.33
+    ],
+    [
       "Hindalco",
-      -2.96
+      -1.78
     ],
     [
-      "JSW Steel",
-      -2.43
+      "State Bank of India",
+      -1.52
     ],
     [
-      "HDFC Bank",
-      -2.23
+      "Maruti Suzuki",
+      -1.42
     ],
     [
-      "Hindustan Unilever",
-      -2.15
-    ],
-    [
-      "Kotak Mahindra Bank",
-      -1.88
+      "Asian Paints",
+      -1.13
     ]
   ]
 }
