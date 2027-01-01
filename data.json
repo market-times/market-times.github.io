@@ -1,77 +1,77 @@
 {
-  "asOf": "Friday, 01 January 2027 (updated 14:30 IST)",
+  "asOf": "Friday, 01 January 2027 (updated 23:19 IST)",
   "nifty": {
-    "p": 25272.5,
-    "c": -37.4,
-    "pc": -0.15
+    "p": 25275.5,
+    "c": -34.4,
+    "pc": -0.14
   },
   "brief": [
-    "The Nifty 50 fell 0.15% to 25,272.50, and the Sensex fell 0.17% to 82,108.72.",
-    "Of the 33 large-cap stocks tracked, 13 rose and 20 fell. Nestle India led the gainers (+1.57%) and State Bank of India was the weakest (-1.18%)."
+    "The Nifty 50 fell 0.14% to 25,275.50, and the Sensex fell 0.02% to 82,228.83.",
+    "Of the 33 large-cap stocks tracked, 11 rose and 22 fell. Nestle India led the gainers (+2.04%) and State Bank of India was the weakest (-1.20%)."
   ],
   "idx": [
     [
       "NIFTY 50",
-      25272.5,
-      -37.4,
-      -0.15
+      25275.5,
+      -34.4,
+      -0.14
     ],
     [
       "SENSEX",
-      82108.72,
-      -140.47,
-      -0.17
+      82228.83,
+      -20.36,
+      -0.02
     ],
     [
       "BANK NIFTY",
-      62769.0,
-      -190.55,
-      -0.3
+      62838.0,
+      -121.55,
+      -0.19
     ]
   ],
   "stk": [
     [
       "TCS",
       "NSE: TCS",
-      2490.7,
-      -1.12
+      2506.0,
+      -0.51
     ],
     [
       "Infosys",
       "NSE: INFY",
-      1074.9,
-      -1.06
+      1074.0,
+      -1.14
     ],
     [
       "HCL Technologies",
       "NSE: HCLTECH",
-      1420.0,
-      -1.01
+      1418.0,
+      -1.15
     ],
     [
       "HDFC Bank",
       "NSE: HDFCBANK",
-      843.5,
-      -0.52
+      842.5,
+      -0.64
     ],
     [
       "Reliance Industries",
       "NSE: RELIANCE",
-      1219.9,
-      -0.9
+      1230.7,
+      -0.02
     ],
     [
       "Hindalco",
       "NSE: HINDALCO",
-      906.65,
-      -0.25
+      906.0,
+      -0.32
     ]
   ],
   "com": [
     [
       "USD / INR",
-      "93.63",
-      "&#9650; rupee stronger by 5 paise"
+      "93.56",
+      "&#9650; rupee stronger by 13 paise"
     ],
     [
       "Brent crude",
@@ -82,45 +82,45 @@
   "gain": [
     [
       "Nestle India",
-      1.57
-    ],
-    [
-      "Coal India",
-      1.14
+      2.04
     ],
     [
       "Axis Bank",
-      1.06
+      1.53
     ],
     [
       "Maruti Suzuki",
-      1.04
+      0.95
     ],
     [
-      "ITC",
+      "Coal India",
       0.78
+    ],
+    [
+      "Titan",
+      0.61
     ]
   ],
   "lose": [
     [
       "State Bank of India",
-      -1.18
-    ],
-    [
-      "TCS",
-      -1.12
-    ],
-    [
-      "Infosys",
-      -1.06
+      -1.2
     ],
     [
       "HCL Technologies",
-      -1.01
+      -1.15
     ],
     [
-      "Reliance Industries",
-      -0.9
+      "Infosys",
+      -1.14
+    ],
+    [
+      "Tata Steel",
+      -1.02
+    ],
+    [
+      "JSW Steel",
+      -0.8
     ]
   ]
 }
