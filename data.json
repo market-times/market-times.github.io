@@ -1,26 +1,26 @@
 {
-  "asOf": "Thursday, 31 December 2026 (updated 04:30 IST)",
+  "asOf": "Friday, 01 January 2027 (updated 08:42 IST)",
   "nifty": {
-    "p": 25309.9,
-    "c": 231.25,
-    "pc": 0.92
+    "p": 25275.5,
+    "c": -34.4,
+    "pc": -0.14
   },
   "brief": [
-    "The Nifty 50 rose 0.92% to 25,309.90, and the Sensex rose 0.86% to 82,249.19.",
+    "The Nifty 50 fell 0.14% to 25,275.50, and the Sensex fell 0.12% to 82,154.55.",
     "Of the 33 large-cap stocks tracked, 23 rose and 10 fell. Bajaj Auto led the gainers (+4.23%) and UltraTech Cement was the weakest (-3.38%)."
   ],
   "idx": [
     [
       "NIFTY 50",
-      25309.9,
-      231.25,
-      0.92
+      25275.5,
+      -34.4,
+      -0.14
     ],
     [
       "SENSEX",
-      82249.19,
-      702.77,
-      0.86
+      82154.55,
+      -94.64,
+      -0.12
     ],
     [
       "BANK NIFTY",
@@ -70,8 +70,8 @@
   "com": [
     [
       "USD / INR",
-      "93.56",
-      "&#9650; rupee stronger by 13 paise"
+      "93.68",
+      "&#9660; rupee weaker by 11 paise"
     ],
     [
       "Brent crude",
