@@ -1,5 +1,5 @@
 {
-  "asOf": "Friday, 01 January 2027 (updated 08:42 IST)",
+  "asOf": "Friday, 01 January 2027 (updated 16:28 IST)",
   "nifty": {
     "p": 25275.5,
     "c": -34.4,
@@ -7,7 +7,7 @@
   },
   "brief": [
     "The Nifty 50 fell 0.14% to 25,275.50, and the Sensex fell 0.12% to 82,154.55.",
-    "Of the 33 large-cap stocks tracked, 23 rose and 10 fell. Bajaj Auto led the gainers (+4.23%) and UltraTech Cement was the weakest (-3.38%)."
+    "Of the 33 large-cap stocks tracked, 11 rose and 22 fell. Nestle India led the gainers (+2.04%) and State Bank of India was the weakest (-1.20%)."
   ],
   "idx": [
     [
@@ -33,45 +33,45 @@
     [
       "TCS",
       "NSE: TCS",
-      2518.9,
-      3.56
+      2506.0,
+      -0.51
     ],
     [
       "Infosys",
       "NSE: INFY",
-      1086.4,
-      -0.15
+      1074.0,
+      -1.14
     ],
     [
       "HCL Technologies",
       "NSE: HCLTECH",
-      1434.5,
-      2.68
+      1418.0,
+      -1.15
     ],
     [
       "HDFC Bank",
       "NSE: HDFCBANK",
-      847.9,
-      1.94
+      842.5,
+      -0.64
     ],
     [
       "Reliance Industries",
       "NSE: RELIANCE",
-      1231.0,
-      0.84
+      1230.7,
+      -0.02
     ],
     [
       "Hindalco",
       "NSE: HINDALCO",
-      908.95,
-      3.87
+      906.0,
+      -0.32
     ]
   ],
   "com": [
     [
       "USD / INR",
-      "93.68",
-      "&#9660; rupee weaker by 11 paise"
+      "93.55",
+      "&#9650; rupee stronger by 13 paise"
     ],
     [
       "Brent crude",
@@ -81,46 +81,46 @@
   ],
   "gain": [
     [
-      "Bajaj Auto",
-      4.23
+      "Nestle India",
+      2.04
     ],
     [
-      "Hindalco",
-      3.87
+      "Axis Bank",
+      1.53
     ],
     [
-      "TCS",
-      3.56
+      "Maruti Suzuki",
+      0.95
     ],
     [
-      "Kotak Mahindra Bank",
-      3.04
+      "Coal India",
+      0.78
     ],
     [
-      "HCL Technologies",
-      2.68
+      "Titan",
+      0.61
     ]
   ],
   "lose": [
     [
-      "UltraTech Cement",
-      -3.38
+      "State Bank of India",
+      -1.2
     ],
     [
-      "Sun Pharma",
-      -3.18
+      "HCL Technologies",
+      -1.15
     ],
     [
-      "Titan",
-      -1.55
+      "Infosys",
+      -1.14
     ],
     [
-      "Wipro",
-      -1.43
+      "Tata Steel",
+      -1.02
     ],
     [
-      "Bajaj Finance",
-      -1.01
+      "JSW Steel",
+      -0.8
     ]
   ]
 }
